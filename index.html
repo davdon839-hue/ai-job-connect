@@ -1,1 +1,101 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Job Connect</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6fa;color:#183047;line-height:1.6}
+header{background:#102b46;color:white;padding:20px;text-align:center}
+.hero{background:linear-gradient(120deg,#102b46,#176b87);color:white;text-align:center;padding:55px 20px}
+h1{font-size:36px}
+section{padding:30px 20px;max-width:950px;margin:auto}
+.card{background:white;padding:20px;border-radius:12px;margin:15px 0;box-shadow:0 2px 10px #0001}
+button{background:#f4b942;color:#102b46;padding:13px 20px;border:0;border-radius:7px;font-weight:bold}
+input,select,textarea{display:block;width:100%;padding:12px;margin:10px 0;border:1px solid #ccc;border-radius:6px;font:inherit}
+footer{background:#102b46;color:white;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h2>🌍 AI Job Connect</h2>
+<p>Connecting your skills to global opportunities</p>
+</header>
+
+<div class="hero">
+<h1>Find Legitimate Remote Jobs</h1>
+<p>Explore AI training, translation, transcription and data annotation opportunities.</p>
+<a href="#jobs"><button>Explore Opportunities</button></a>
+</div>
+
+<section id="jobs">
+<div class="card">
+<h2>Search Remote Jobs</h2>
+<input id="keyword" placeholder="Enter job title or skill">
+<select id="location">
+<option>Nigeria</option>
+<option>Worldwide</option>
+</select>
+<button onclick="searchJobs()">Search Jobs</button>
+<p id="result"></p>
+</div>
+</section>
+
+<section>
+<h2>Explore Job Categories</h2>
+<div class="card"><h3>🤖 AI Training</h3><p>AI evaluation and language assessment.</p></div>
+<div class="card"><h3>📊 Data Annotation</h3><p>Label and review data for AI projects.</p></div>
+<div class="card"><h3>🌐 Translation</h3><p>Igbo, English and Pidgin language opportunities.</p></div>
+<div class="card"><h3>🎧 Transcription</h3><p>Convert audio recordings into written text.</p></div>
+</section>
+
+<section>
+<div class="card">
+<h2>Protect Yourself From Job Scams</h2>
+<ul>
+<li>Do not pay registration or activation fees.</li>
+<li>Verify employers and official application links.</li>
+<li>Never share your banking PIN or password.</li>
+<li>Check whether Nigeria is eligible before applying.</li>
+</ul>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>CV Profile Assistant</h2>
+<input id="name" placeholder="Your name">
+<textarea id="skills" placeholder="Your skills"></textarea>
+<button onclick="makeCV()">Create My Profile</button>
+<p id="cvresult"></p>
+</div>
+</section>
+
+<footer>
+<h3>AI Job Connect</h3>
+<p>Helping people discover safer remote-work opportunities.</p>
+<p>© 2026 AI Job Connect</p>
+</footer>
+
+<script>
+function searchJobs(){
+let word=document.getElementById("keyword").value;
+let place=document.getElementById("location").value;
+document.getElementById("result").textContent=
+"Search: "+(word||"All jobs")+". Location: "+place+
+". Verified live listings are not connected yet.";
+}
+function makeCV(){
+let name=document.getElementById("name").value.trim();
+let skills=document.getElementById("skills").value.trim();
+if(!name||!skills){alert("Enter your name and skills first.");return;}
+document.getElementById("cvresult").textContent=
+name+" is a motivated candidate with skills in "+skills+
+", interested in legitimate remote-work opportunities.";
+}
+</script>
+</body>
+</html>
